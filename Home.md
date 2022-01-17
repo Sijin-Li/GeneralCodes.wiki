@@ -10,3 +10,10 @@ Codes here are programmed by myself and are used to simplify the processing in t
 > * selecting specific files according to user requirements and moving them to a new path
 > * producing training patches with special data types (such as samples for pix2pix which needs concatenating two individual samples).
 
+## General CNNs
+I used UNet, ResNet, ResUNet, pix2pix before, and I'll put them here in the next few weeks.
+> * UNet
+> * ResUNet
+> * pix2pix
+
+
